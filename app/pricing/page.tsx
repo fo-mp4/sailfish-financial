@@ -4,51 +4,51 @@ import Link from 'next/link'
 
 const PLANS = [
   {
-    name: 'Starter',
-    price: '$199',
-    description: 'For solo operators and new businesses getting their books in order.',
-    transactions: 'Up to 75 transactions/mo',
+    name: 'Solo Operator',
+    price: '$349',
+    description: 'For contractors and first-time flippers running one entity and a project or two.',
+    transactions: '1 entity · up to 2 active projects',
     features: [
       'Monthly bookkeeping & reconciliation',
+      'Job cost tracking on every project',
       'Monthly P&L and cash flow report',
-      'You add us to your QuickBooks as an accountant user',
+      'You add me to your QuickBooks as an accountant user',
       'Books closed by the 5th',
-      'Email support (same-day replies)',
-      'Year-end tax-ready file',
+      'Year-end tax-ready file for your CPA',
     ],
     cta: 'Get started',
     highlight: false,
   },
   {
-    name: 'Growth',
-    price: '$349',
-    description: 'For growing businesses with more volume and more complexity.',
-    transactions: 'Up to 200 transactions/mo',
+    name: 'Builder / Flipper',
+    price: '$599',
+    description: 'For active builders and flippers juggling multiple projects and entities.',
+    transactions: 'Up to 3 entities · unlimited projects',
     features: [
-      'Everything in Starter',
-      'Invoicing & collections management',
+      'Everything in Solo Operator',
+      'Per-project P&L on every job',
+      'Construction loan & draw tracking',
+      'Subcontractor & 1099 tracking',
       'Quarterly tax estimates',
-      'Accounts payable tracking',
       'Priority email support (same-day replies)',
-      'Monthly financial summary with key insights',
     ],
     cta: 'Get started',
     highlight: true,
   },
   {
-    name: 'Pro',
-    price: '$549',
-    description: 'For established businesses that need full-service financial oversight.',
-    transactions: 'Unlimited transactions',
+    name: 'Developer',
+    price: 'From $899',
+    description: 'For small developers with multi-entity structures and lender reporting needs.',
+    transactions: 'Multi-entity · quoted to your structure',
     features: [
-      'Everything in Growth',
-      'Multi-account & entity support',
+      'Everything in Builder / Flipper',
+      'Work-in-progress (WIP) schedule',
       'Cash flow forecasting',
       'Payroll coordination',
-      'Priority email with same-day response guarantee',
       'CPA liaison at year-end',
+      'Custom quote — priced to your entity count',
     ],
-    cta: 'Get started',
+    cta: 'Get a quote',
     highlight: false,
   },
 ]
@@ -75,7 +75,7 @@ export default function PricingPage() {
             </h1>
             <p className="text-white/60 text-lg leading-relaxed">
               One rate covers everything. No hourly billing, no add-on fees, no contracts.
-              Cancel anytime — though most clients stay for years.
+              Priced on your entities and projects — not transaction counts that punish a busy month.
             </p>
           </div>
 
@@ -174,7 +174,7 @@ export default function PricingPage() {
           <div className="mt-12 flex flex-wrap justify-center gap-x-10 gap-y-3 text-white/35 text-sm">
             <span>No contracts — cancel anytime</span>
             <span className="text-white/15">·</span>
-            <span>US-based, Tallahassee FL</span>
+            <span>Serving Georgia &amp; Florida</span>
             <span className="text-white/15">·</span>
             <span>QuickBooks access required before start</span>
             <span className="text-white/15">·</span>
@@ -183,8 +183,10 @@ export default function PricingPage() {
 
           {/* Catch-up note */}
           <p className="mt-6 text-center text-white/25 text-xs leading-relaxed max-w-lg mx-auto">
-            If catch-up work is needed, each prior month we fix is billed at your plan&apos;s monthly rate.
-            We&apos;ll tell you exactly how many months need attention before any work begins.
+            New clients: a one-time onboarding fee equal to one month&apos;s rate covers your QuickBooks
+            setup, chart of accounts, and opening balances — quoted up front, no surprises.
+            If catch-up work is needed, each prior month fixed is billed at your plan&apos;s monthly rate,
+            and you&apos;ll know exactly how many months need attention before any work begins.
           </p>
 
         </div>

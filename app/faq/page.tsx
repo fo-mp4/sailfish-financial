@@ -28,7 +28,7 @@ const FAQS = [
     items: [
       {
         q: 'Are there any hidden fees?',
-        a: "No. Your monthly rate is your monthly rate. We don't charge extra for catch-up work within your transaction volume, rush reports, or email questions. The only add-on would be if your transaction volume grows beyond your plan tier — and we'd tell you that in advance.",
+        a: "No. Your monthly rate is your monthly rate. There's no extra charge for rush reports, email questions, or a busy month. Pricing only changes if you add entities beyond your plan tier — and you'd hear that from me in advance, never on an invoice.",
       },
       {
         q: 'What if I have months of catch-up work?',
@@ -53,7 +53,7 @@ const FAQS = [
       },
       {
         q: 'Will my books be ready for tax season?',
-        a: "That's built into how we work. Your books follow IRS Schedule C from day one. At year-end, we produce a clean, organized file your CPA can open and work from immediately — no cleanup, no questions, no stress.",
+        a: "That's built into how we work. Your books are structured for your entity from day one — LLC, partnership, or S-corp — with every cost coded to its job. At year-end, your CPA gets a clean, organized file they can work from immediately — no cleanup, no questions, no stress.",
       },
     ],
   },

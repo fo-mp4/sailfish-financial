@@ -68,7 +68,7 @@ export default function ContactPage() {
           <ContactForm />
 
           <p className="mt-10 text-center text-white/20 text-xs">
-            Based in Tallahassee, FL &nbsp;·&nbsp; 650 W Gaines St
+            Serving Georgia &amp; Florida &nbsp;·&nbsp; Sugar Hill, GA &amp; Tallahassee, FL
           </p>
 
         </section>

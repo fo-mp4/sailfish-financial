@@ -30,7 +30,7 @@ export default function Footer() {
 
         <div className="mt-8 pt-8 border-t border-white/5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <p className="text-silver/25 text-xs">
-            © {new Date().getFullYear()} Sailfish Financial · 650 W Gaines St, Tallahassee, FL
+            © {new Date().getFullYear()} Sailfish Financial · Serving Georgia &amp; Florida
           </p>
           <div className="flex flex-col sm:items-end gap-2">
             <div className="flex gap-4">

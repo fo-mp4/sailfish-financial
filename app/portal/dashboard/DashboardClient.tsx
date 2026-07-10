@@ -345,8 +345,8 @@ export default function DashboardClient({ userId, businessName, contactName, ava
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-white/5">
                 {[
                   { label: 'Billing Cycle', value: 'Monthly' },
-                  { label: 'Reports Delivered', value: 'By the 10th' },
-                  { label: 'Includes', value: '15 financial charts + KPI summary' },
+                  { label: 'Books Closed', value: 'By the 5th' },
+                  { label: 'Includes', value: 'P&L, per-project numbers + KPI summary' },
                 ].map(({ label, value }) => (
                   <div key={label}>
                     <p className="text-silver/30 text-xs tracking-wide uppercase mb-1">{label}</p>

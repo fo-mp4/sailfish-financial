@@ -17,9 +17,9 @@ const services = [
           d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
       </svg>
     ),
-    title: 'Financial Reports',
+    title: 'Job Costing & Per-Project P&L',
     description:
-      "A monthly P&L and cash flow summary in plain English. No accounting degree required — you'll actually understand it.",
+      "Every cost coded to the job it belongs to — materials, subs, permits, carry costs. You see what each project actually made, not just a blended bank balance.",
   },
   {
     icon: (
@@ -28,9 +28,9 @@ const services = [
           d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
       </svg>
     ),
-    title: 'Invoicing & Collections',
+    title: 'Draw & Loan Tracking',
     description:
-      'Branded invoices sent for you, payment tracking, and friendly follow-ups on overdue balances. Spend less time chasing, more time working.',
+      'Construction loans, draw schedules, and interest reconciled every month — so your books match what the bank has actually funded, down to the dollar.',
   },
   {
     icon: (
@@ -39,9 +39,9 @@ const services = [
           d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
       </svg>
     ),
-    title: 'Quarterly Tax Estimates',
+    title: 'Subcontractor & 1099 Tracking',
     description:
-      "Know what to set aside before the IRS deadline. No surprises, no penalties — just a clear number based on what you actually earned.",
+      "W-9s collected, sub payments tracked all year, and 1099s ready in January instead of a scramble. Your subs get paid right and the IRS stays happy.",
   },
   {
     icon: (
@@ -52,7 +52,7 @@ const services = [
     ),
     title: 'QuickBooks Setup & Cleanup',
     description:
-      'Starting from scratch or fixing years of messy data. Chart of accounts, opening balances, and historical imports — done right the first time.',
+      'A chart of accounts built for construction and flips — not a generic template. Starting fresh or untangling years of messy data, done right the first time.',
   },
   {
     icon: (
@@ -63,7 +63,7 @@ const services = [
     ),
     title: 'Year-End Tax Prep',
     description:
-      "Hand your CPA a clean, organized file at year-end instead of a shoebox. Your books are structured around IRS Schedule C from day one.",
+      "Hand your CPA a clean, organized file at year-end instead of a shoebox. Books structured for your entity from day one — LLC, partnership, or S-corp.",
   },
 ]
 
@@ -108,8 +108,9 @@ export default function Services() {
           <p className="text-white/40 text-sm">
             Not sure what you need?{' '}
             <a href="/contact" className="text-teal-400 hover:text-teal-300 transition-colors underline underline-offset-4">
-              Not sure what you need? <a href="/contact" className="text-teal-400 hover:text-teal-300 transition-colors underline underline-offset-4">Send us a message</a> and we&apos;ll point you in the right direction.
-            </a>
+              Send me a message
+            </a>{' '}
+            and I&apos;ll point you in the right direction.
           </p>
         </div>
 

@@ -9,8 +9,8 @@ export default function CTABand() {
           Let&rsquo;s get your books right.
         </h2>
         <p className="text-silver/50 text-lg leading-relaxed mb-10 max-w-xl mx-auto">
-          Send us a message and we&rsquo;ll follow up within one business day to learn about your business and see if we&rsquo;re a fit.
-          No pressure, no pitch deck.
+          Send me a message and I&rsquo;ll follow up within one business day to learn
+          about your projects and see if we&rsquo;re a fit. No pressure, no pitch deck.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Link
@@ -29,7 +29,10 @@ export default function CTABand() {
             FordFox@sailfishfinancial.com
           </a>
         </div>
-        <p className="mt-8 text-silver/30 text-xs">Serving US small businesses · Based in Tallahassee, FL</p>
+        {/* TODO: when a Calendly/Cal.com account exists, replace the mailto above
+            with a "Book a free 20-minute books review" link — a booked call
+            converts far better than an email. */}
+        <p className="mt-8 text-silver/30 text-xs">Serving builders, flippers &amp; small developers across Georgia and Florida</p>
       </div>
     </section>
   )

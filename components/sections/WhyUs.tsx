@@ -12,12 +12,12 @@ const pillars = [
   {
     number: '03',
     title: 'You talk to me directly',
-    body: "No account managers, no ticketing systems, no being passed around. You have our direct line. Questions get answered the same day.",
+    body: "No account managers, no ticketing systems, no being passed around. You have my direct line, and questions get answered the same day.",
   },
   {
     number: '04',
-    title: 'Built around your tax return',
-    body: "Your books follow IRS Schedule C from day one. At tax time, hand your CPA a clean file — not a mess to untangle.",
+    title: 'Built for project money',
+    body: "Generic bookkeepers blend everything into one P&L. I code every dollar to its job — so lot purchases, draws, subs, and carry costs land where they belong.",
   },
 ]
 
@@ -39,12 +39,13 @@ export default function WhyUs() {
               <em style={{ color: '#14A8C8', fontStyle: 'italic', fontWeight: 300 }}>actually feels easy.</em>
             </h2>
             <p className="text-white/65 text-lg leading-relaxed mb-6">
-              Most bookkeeping services are built for big companies — slow, expensive, and full of people
-              you&apos;ve never met. Sailfish is focused entirely on small businesses in the US.
+              Most bookkeepers treat a flip like a coffee shop — one lump P&amp;L where
+              your projects disappear. Sailfish is built entirely for builders,
+              flippers, and small developers in Georgia and Florida.
             </p>
             <p className="text-white/65 text-lg leading-relaxed mb-8">
-              You get fast turnaround, honest pricing, and a real person who responds same day.
-              No jargon, no runaround.
+              You get fast turnaround, honest flat pricing, and the founder answering
+              your emails the same day. No jargon, no runaround.
             </p>
             <a
               href="/get-started"

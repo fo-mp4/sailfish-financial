@@ -64,7 +64,7 @@ export default function Hero() {
                 transition-opacity duration-700 ${loaded ? 'opacity-100' : 'opacity-0'}`}
               style={{ transitionDelay: '100ms' }}
             >
-              Tallahassee, FL · US Small Businesses
+              Georgia &amp; Florida · Builders, Flippers &amp; Small Developers
             </p>
 
             <h1
@@ -90,8 +90,9 @@ export default function Hero() {
                 transition-all duration-700 ${loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-5'}`}
               style={{ fontSize: '1.05rem', transitionDelay: '300ms', textShadow: '0 1px 16px rgba(7,24,48,0.9)' }}
             >
-              Flat-rate monthly bookkeeping for US small businesses.
-              Accurate records, clean reports, and no surprises at tax time.
+              Flat-rate monthly bookkeeping for builders, flippers, and small
+              real estate developers. Every job costed, every draw tracked —
+              so you know what each project actually made.
             </p>
 
             <div
@@ -124,6 +125,8 @@ export default function Hero() {
               <span>Flat monthly pricing</span>
               <span className="text-white/30">·</span>
               <span>Books by the 5th</span>
+              <span className="text-white/30">·</span>
+              <span>Per-project P&amp;L</span>
               <span className="text-white/30">·</span>
               <span>Cancel anytime</span>
             </div>

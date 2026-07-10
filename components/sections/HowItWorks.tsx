@@ -2,17 +2,17 @@ const STEPS = [
   {
     number: '01',
     title: 'Connect your accounts',
-    body: 'You fill out a short intake form and add us as an accountant user in your QuickBooks. Then you share read-only access to your bank accounts — no installs, no setup on your end.',
+    body: 'You fill out a short intake form and add me as an accountant user in your QuickBooks. Then you share read-only access to your bank accounts — no installs, no setup on your end.',
   },
   {
     number: '02',
-    title: 'We handle your books',
-    body: 'Every month we categorize transactions, reconcile accounts, and close your books. If something looks off, we flag it. You stay focused on your business — we stay focused on the numbers.',
+    title: 'I handle your books',
+    body: 'Every month I categorize transactions, code costs to their jobs, reconcile accounts and loan draws, and close your books. If something looks off, you hear about it — not at tax time, now.',
   },
   {
     number: '03',
     title: 'You get a clear picture',
-    body: 'By the 10th, your dashboard updates with 15 financial charts, a P&L summary, and your key metrics. Everything you need to understand where your money went and where you stand.',
+    body: 'By the 5th, your books are closed and your dashboard updates with your overall P&L, per-project numbers, and cash position. You know exactly where every job stands before you commit to the next one.',
   },
 ]
 
