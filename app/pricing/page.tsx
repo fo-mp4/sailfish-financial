@@ -5,9 +5,9 @@ import Link from 'next/link'
 const PLANS = [
   {
     name: 'Essentials',
-    price: '$349',
-    description: 'The typical trade business — an owner, a crew of one or two, and books that just need to be right.',
-    transactions: '2 accounts · 1 card · up to 150 transactions/mo',
+    price: '$275–$325',
+    description: 'Solo operators and one-truck trades under about $100k a year — books that just need to be right.',
+    transactions: '1 business · 2 accounts · 1 card',
     features: [
       'Every account connected through the bank feed',
       'All accounts reconciled to statement monthly',
@@ -21,9 +21,9 @@ const PLANS = [
   },
   {
     name: 'Standard',
-    price: '$599',
-    description: 'More accounts, more volume, more moving parts — with the same clean close every month.',
-    transactions: 'Up to 5 accounts · 3 cards · up to 400 transactions/mo',
+    price: '$400–$550',
+    description: 'Growing trade businesses with a crew, several accounts, and real volume moving through them.',
+    transactions: 'Up to 5 accounts · 3 cards',
     features: [
       'Everything in Essentials',
       'Higher transaction volume',
@@ -37,8 +37,8 @@ const PLANS = [
   },
   {
     name: 'Multi-Entity',
-    price: 'From $899',
-    description: 'More than one entity, or books that a lender, partner, or board is going to read.',
+    price: '$550–$800',
+    description: 'Established or multi-entity operations, or books a lender, partner, or board is going to read.',
     transactions: '2+ entities · quoted to your structure',
     features: [
       'Everything in Standard',
@@ -103,8 +103,9 @@ export default function PricingPage() {
             </h1>
             <p className="text-white/60 text-lg leading-relaxed">
               One rate covers your monthly books. No hourly billing, no contracts, no invoice
-              you didn&apos;t see coming. Priced on the size of your business — and if you want
-              more detail than the basics, it&apos;s an add-on with a number on it.
+              you didn&apos;t see coming. Where you land in a range depends on how many accounts
+              and how much volume you actually have — you get your exact number before you commit,
+              and it doesn&apos;t move unless your business does.
             </p>
           </div>
 
@@ -136,8 +137,8 @@ export default function PricingPage() {
                   </p>
                   <div className="flex items-end gap-1.5 mb-3">
                     <span
-                      className="text-white"
-                      style={{ fontFamily: 'var(--font-cormorant)', fontSize: '3rem', fontWeight: 600, lineHeight: 1 }}
+                      className="text-white whitespace-nowrap"
+                      style={{ fontFamily: 'var(--font-cormorant)', fontSize: 'clamp(1.75rem, 3vw, 2.3rem)', fontWeight: 600, lineHeight: 1 }}
                     >
                       {plan.price}
                     </span>
@@ -170,6 +171,42 @@ export default function PricingPage() {
                 </Link>
               </div>
             ))}
+          </div>
+
+          {/* Quarterly option */}
+          <div
+            className="rounded-2xl border p-8 md:p-10 mb-14 flex flex-col md:flex-row md:items-center gap-8"
+            style={{ backgroundColor: 'rgba(14,143,172,0.06)', borderColor: 'rgba(14,143,172,0.28)' }}
+          >
+            <div className="flex-1">
+              <p className="text-teal-400 text-xs font-medium tracking-[0.22em] uppercase mb-4">
+                Another option
+              </p>
+              <h3
+                className="text-white mb-3"
+                style={{ fontFamily: 'var(--font-cormorant)', fontSize: '1.75rem', fontWeight: 500 }}
+              >
+                Don&apos;t need it every month?
+              </h3>
+              <p className="text-white/60 text-sm leading-relaxed max-w-xl">
+                Plenty of trade businesses don&apos;t need a report landing every month — they just
+                need books that are clean and ready at tax time. We&apos;ll run yours quarterly
+                instead: same reconciliation, same tie-outs, same year-end file for your CPA, closed
+                four times a year instead of twelve.
+              </p>
+            </div>
+
+            <div className="md:text-right md:pl-8 md:border-l border-white/10 flex-shrink-0">
+              <p
+                className="text-white leading-none mb-2"
+                style={{ fontFamily: 'var(--font-cormorant)', fontSize: '2.75rem', fontWeight: 600 }}
+              >
+                75<span className="text-teal-400">%</span>
+              </p>
+              <p className="text-white/45 text-xs leading-relaxed max-w-[13rem] md:ml-auto">
+                of your plan&apos;s monthly rate, billed once a quarter
+              </p>
+            </div>
           </div>
 
           {/* Add-ons */}
@@ -277,7 +314,7 @@ export default function PricingPage() {
             <span className="text-white/15">·</span>
             <span>QuickBooks access required before start</span>
             <span className="text-white/15">·</span>
-            <span>Books closed by the 5th every month</span>
+            <span>Monthly books closed by the 5th</span>
           </div>
 
           {/* Catch-up note */}

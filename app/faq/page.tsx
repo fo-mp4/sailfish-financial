@@ -39,6 +39,14 @@ const FAQS = [
         a: "If your books need catch-up work, we bill your monthly plan rate for each prior month we fix — so the cost is predictable and tied directly to the work done. We'll tell you exactly how many months need attention before we start. Once we're current, you move to normal monthly billing. No obligation to continue after the cleanup if you'd prefer to take it from there.",
       },
       {
+        q: 'Do I have to do this monthly?',
+        a: "No. If you don't need a report every month and mainly want books that are clean at tax time, we can run them quarterly at 75% of your plan's monthly rate, billed once a quarter. You get the same reconciliation, the same tie-outs, and the same year-end file for your CPA — just closed four times a year instead of twelve. The tradeoff is that you're looking at your numbers a quarter behind, so if you make decisions off your P&L, monthly is worth the difference.",
+      },
+      {
+        q: 'Why is the price a range?',
+        a: "Because two businesses on the same plan aren't always the same amount of work. Five accounts and a card with heavy volume takes longer than two accounts and light volume. Rather than quote everyone the top of the range or lose money at the bottom of it, we look at your actual accounts before quoting. You get one number, in writing, before you commit — and it doesn't change unless your business does.",
+      },
+      {
         q: 'Can I cancel anytime?',
         a: "Yes. No contracts, no cancellation fees. Give us notice before your next billing cycle and that's it. We'll send you a clean export of everything we've done so you're never left without your records.",
       },
