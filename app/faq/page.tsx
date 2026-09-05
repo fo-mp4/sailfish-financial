@@ -53,7 +53,7 @@ const FAQS = [
       },
       {
         q: 'Will my books be ready for tax season?',
-        a: "That's built into how we work. Your books are structured for your entity from day one — LLC, partnership, or S-corp — with every cost coded to its job. At year-end, your CPA gets a clean, organized file they can work from immediately — no cleanup, no questions, no stress.",
+        a: "That's built into how we work. Your books are structured for your entity from day one — LLC, partnership, or S-corp — and reconciled every month. At year-end, your CPA gets a clean, organized file they can work from immediately — no cleanup, no questions, no stress.",
       },
     ],
   },

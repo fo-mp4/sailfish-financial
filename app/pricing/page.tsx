@@ -4,14 +4,14 @@ import Link from 'next/link'
 
 const PLANS = [
   {
-    name: 'Solo Operator',
+    name: 'Essentials',
     price: '$349',
-    description: 'For contractors and first-time flippers running one entity and a project or two.',
-    transactions: '1 entity · up to 2 active projects',
+    description: 'For solo operators and small businesses running one clean set of books.',
+    transactions: '1 business · up to 3 accounts',
     features: [
       'Monthly bookkeeping & reconciliation',
-      'Job cost tracking on every project',
       'Monthly P&L and cash flow report',
+      'Receipt capture & expense tracking',
       'You add me to your QuickBooks as an accountant user',
       'Books closed by the 5th',
       'Year-end tax-ready file for your CPA',
@@ -20,29 +20,29 @@ const PLANS = [
     highlight: false,
   },
   {
-    name: 'Builder / Flipper',
+    name: 'Growth',
     price: '$599',
-    description: 'For active builders and flippers juggling multiple projects and entities.',
-    transactions: 'Up to 3 entities · unlimited projects',
+    description: 'For growing businesses with more accounts, more volume, and invoices to chase.',
+    transactions: 'Up to 2 entities · higher transaction volume',
     features: [
-      'Everything in Solo Operator',
-      'Per-project P&L on every job',
-      'Construction loan & draw tracking',
-      'Subcontractor & 1099 tracking',
+      'Everything in Essentials',
+      'Invoicing & accounts receivable follow-up',
       'Quarterly tax estimates',
+      'Month-over-month trend reporting',
+      'Unlimited accounts & credit cards',
       'Priority email support (same-day replies)',
     ],
     cta: 'Get started',
     highlight: true,
   },
   {
-    name: 'Developer',
+    name: 'Full Service',
     price: 'From $899',
-    description: 'For small developers with multi-entity structures and lender reporting needs.',
+    description: 'For established businesses with multiple entities and more involved reporting needs.',
     transactions: 'Multi-entity · quoted to your structure',
     features: [
-      'Everything in Builder / Flipper',
-      'Work-in-progress (WIP) schedule',
+      'Everything in Growth',
+      'Multi-entity bookkeeping',
       'Cash flow forecasting',
       'Payroll coordination',
       'CPA liaison at year-end',
@@ -75,7 +75,7 @@ export default function PricingPage() {
             </h1>
             <p className="text-white/60 text-lg leading-relaxed">
               One rate covers everything. No hourly billing, no add-on fees, no contracts.
-              Priced on your entities and projects — not transaction counts that punish a busy month.
+              Priced on the size of your business — not transaction counts that punish a busy month.
             </p>
           </div>
 

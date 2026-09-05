@@ -7,12 +7,12 @@ const STEPS = [
   {
     number: '02',
     title: 'I handle your books',
-    body: 'Every month I categorize transactions, code costs to their jobs, reconcile accounts and loan draws, and close your books. If something looks off, you hear about it — not at tax time, now.',
+    body: 'Every month I categorize your transactions, reconcile every account, and close your books. If something looks off, you hear about it — not at tax time, now.',
   },
   {
     number: '03',
     title: 'You get a clear picture',
-    body: 'By the 5th, your books are closed and your dashboard updates with your overall P&L, per-project numbers, and cash position. You know exactly where every job stands before you commit to the next one.',
+    body: 'By the 5th, your books are closed and your dashboard updates with your P&L, cash position, and what changed since last month. You know exactly where the business stands before you make your next call.',
   },
 ]
 

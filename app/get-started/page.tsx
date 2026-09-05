@@ -13,7 +13,7 @@ export default function GetStartedPage() {
             Let's get your books <span className="italic text-teal-400">handled.</span>
           </h1>
           <p className="text-silver/60 text-base leading-relaxed">
-            Fill out the form below and I&apos;ll follow up within one business day to discuss your projects and get you set up.
+            Fill out the form below and I&apos;ll follow up within one business day to discuss your business and get you set up.
           </p>
         </div>
 

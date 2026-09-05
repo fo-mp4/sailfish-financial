@@ -35,9 +35,9 @@ export default function Founder() {
               judgment calls that actually protect your numbers.
             </p>
             <p className="text-white/70 text-lg leading-relaxed">
-              I work with builders, flippers, and small developers in Georgia and
-              Florida. If you want to know what each project actually made — not
-              just what your bank balance says — that&apos;s exactly what I do.
+              I work with small business owners across Georgia and Florida. If you
+              want to know what your business actually made last month — not just
+              what your bank balance says — that&apos;s exactly what I do.
             </p>
             <p className="text-white/40 text-sm">
               Sugar Hill, GA &nbsp;·&nbsp; Tallahassee, FL &nbsp;·&nbsp; Serving clients remotely across both states

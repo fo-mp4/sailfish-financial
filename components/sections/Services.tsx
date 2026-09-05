@@ -17,9 +17,9 @@ const services = [
           d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
       </svg>
     ),
-    title: 'Job Costing & Per-Project P&L',
+    title: 'Monthly Reports & P&L',
     description:
-      "Every cost coded to the job it belongs to — materials, subs, permits, carry costs. You see what each project actually made, not just a blended bank balance.",
+      "A clean profit & loss, cash position, and month-over-month trends delivered every month — so you can see what's actually working instead of guessing from your bank balance.",
   },
   {
     icon: (
@@ -28,9 +28,9 @@ const services = [
           d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
       </svg>
     ),
-    title: 'Draw & Loan Tracking',
+    title: 'Invoicing & Accounts Receivable',
     description:
-      'Construction loans, draw schedules, and interest reconciled every month — so your books match what the bank has actually funded, down to the dollar.',
+      'Invoices sent on your behalf, every open balance tracked, and overdue accounts followed up on — so you get paid without chasing anyone yourself.',
   },
   {
     icon: (
@@ -39,9 +39,9 @@ const services = [
           d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
       </svg>
     ),
-    title: 'Subcontractor & 1099 Tracking',
+    title: 'Receipt & Expense Tracking',
     description:
-      "W-9s collected, sub payments tracked all year, and 1099s ready in January instead of a scramble. Your subs get paid right and the IRS stays happy.",
+      "Forward a receipt and it gets read, matched to the transaction, and filed against your books. No shoebox, no spreadsheet, nothing to reconstruct in April.",
   },
   {
     icon: (
@@ -52,7 +52,7 @@ const services = [
     ),
     title: 'QuickBooks Setup & Cleanup',
     description:
-      'A chart of accounts built for construction and flips — not a generic template. Starting fresh or untangling years of messy data, done right the first time.',
+      'A chart of accounts built around how your business actually makes money — not a generic template. Starting fresh or untangling months of messy data, done right the first time.',
   },
   {
     icon: (
@@ -61,9 +61,9 @@ const services = [
           d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
       </svg>
     ),
-    title: 'Year-End Tax Prep',
+    title: 'Tax Estimates & Year-End Prep',
     description:
-      "Hand your CPA a clean, organized file at year-end instead of a shoebox. Books structured for your entity from day one — LLC, partnership, or S-corp.",
+      "Quarterly estimates so April is never a surprise, and a clean, organized file for your CPA at year-end. Books structured for your entity from day one — LLC, partnership, or S-corp.",
   },
 ]
 

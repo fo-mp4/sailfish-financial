@@ -16,8 +16,8 @@ const pillars = [
   },
   {
     number: '04',
-    title: 'Built for project money',
-    body: "Generic bookkeepers blend everything into one P&L. I code every dollar to its job — so lot purchases, draws, subs, and carry costs land where they belong.",
+    title: 'Automated where it counts',
+    body: "I built the systems that import, categorize, and reconcile your transactions. The busywork runs itself, so my time goes to the judgment calls that actually protect your numbers.",
   },
 ]
 
@@ -39,9 +39,9 @@ export default function WhyUs() {
               <em style={{ color: '#14A8C8', fontStyle: 'italic', fontWeight: 300 }}>actually feels easy.</em>
             </h2>
             <p className="text-white/65 text-lg leading-relaxed mb-6">
-              Most bookkeepers treat a flip like a coffee shop — one lump P&amp;L where
-              your projects disappear. Sailfish is built entirely for builders,
-              flippers, and small developers in Georgia and Florida.
+              Most small business owners are stuck doing their own books at 11pm or
+              waiting weeks on a bookkeeper who never picks up. Sailfish is built for
+              small businesses across Georgia and Florida who want it simply handled.
             </p>
             <p className="text-white/65 text-lg leading-relaxed mb-8">
               You get fast turnaround, honest flat pricing, and the founder answering
