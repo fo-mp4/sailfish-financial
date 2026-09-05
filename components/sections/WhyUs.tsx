@@ -39,9 +39,10 @@ export default function WhyUs() {
               <em style={{ color: '#14A8C8', fontStyle: 'italic', fontWeight: 300 }}>actually feels easy.</em>
             </h2>
             <p className="text-white/65 text-lg leading-relaxed mb-6">
-              Most small business owners are stuck doing their own books at 11pm or
+              Most trade business owners are stuck doing their own books at 11pm or
               waiting weeks on a bookkeeper who never picks up. Sailfish is built for
-              small businesses across Georgia and Florida who want it simply handled.
+              contractors and service businesses across Georgia and Florida who just
+              want it handled.
             </p>
             <p className="text-white/65 text-lg leading-relaxed mb-8">
               You get fast turnaround, honest flat pricing, and the founder answering

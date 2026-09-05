@@ -6,50 +6,78 @@ const PLANS = [
   {
     name: 'Essentials',
     price: '$349',
-    description: 'For solo operators and small businesses running one clean set of books.',
-    transactions: '1 business · up to 3 accounts',
+    description: 'The typical trade business — an owner, a crew of one or two, and books that just need to be right.',
+    transactions: '2 accounts · 1 card · up to 150 transactions/mo',
     features: [
-      'Monthly bookkeeping & reconciliation',
-      'Monthly P&L and cash flow report',
-      'Receipt capture & expense tracking',
-      'You add me to your QuickBooks as an accountant user',
-      'Books closed by the 5th',
-      'Year-end tax-ready file for your CPA',
+      'Every account connected through the bank feed',
+      'All accounts reconciled to statement monthly',
+      'P&L, balance sheet & cash position after close',
+      '1099 vendor tracking all year',
+      'Payroll & merchant fees tied out',
+      'Year-end file ready for your CPA',
     ],
     cta: 'Get started',
     highlight: false,
   },
   {
-    name: 'Growth',
+    name: 'Standard',
     price: '$599',
-    description: 'For growing businesses with more accounts, more volume, and invoices to chase.',
-    transactions: 'Up to 2 entities · higher transaction volume',
+    description: 'More accounts, more volume, more moving parts — with the same clean close every month.',
+    transactions: 'Up to 5 accounts · 3 cards · up to 400 transactions/mo',
     features: [
       'Everything in Essentials',
-      'Invoicing & accounts receivable follow-up',
-      'Quarterly tax estimates',
+      'Higher transaction volume',
+      'Multiple crews or revenue streams separated',
       'Month-over-month trend reporting',
-      'Unlimited accounts & credit cards',
       'Priority email support (same-day replies)',
+      'One catch-up month included at onboarding',
     ],
     cta: 'Get started',
     highlight: true,
   },
   {
-    name: 'Full Service',
+    name: 'Multi-Entity',
     price: 'From $899',
-    description: 'For established businesses with multiple entities and more involved reporting needs.',
-    transactions: 'Multi-entity · quoted to your structure',
+    description: 'More than one entity, or books that a lender, partner, or board is going to read.',
+    transactions: '2+ entities · quoted to your structure',
     features: [
-      'Everything in Growth',
+      'Everything in Standard',
       'Multi-entity bookkeeping',
-      'Cash flow forecasting',
-      'Payroll coordination',
+      'Consolidated statements across entities',
+      'Inter-company transfers reconciled',
       'CPA liaison at year-end',
       'Custom quote — priced to your entity count',
     ],
     cta: 'Get a quote',
     highlight: false,
+  },
+]
+
+const ADD_ONS = [
+  {
+    name: 'Software integration',
+    price: '$150',
+    detail: 'Jobber, ServiceTitan, Housecall Pro, or your POS synced into QuickBooks instead of run alongside it.',
+  },
+  {
+    name: 'Invoicing & AR follow-up',
+    price: '$100',
+    detail: 'Invoices sent from your books, open balances tracked, and overdue customers followed up on.',
+  },
+  {
+    name: 'Receipt management',
+    price: '$75',
+    detail: 'Forward receipts as you go and we file them against transactions. Purchases over $2,500 are always documented at no charge.',
+  },
+  {
+    name: 'Monthly review call',
+    price: '$75',
+    detail: 'A 30-minute walkthrough of your numbers each month, instead of just getting the statements by email.',
+  },
+  {
+    name: 'Quarterly tax estimates',
+    price: '$50',
+    detail: 'Estimated quarterly figures for planning, so April is not a surprise. Planning only — not tax advice, and not a substitute for your CPA.',
   },
 ]
 
@@ -74,8 +102,9 @@ export default function PricingPage() {
               <em style={{ color: '#14A8C8', fontStyle: 'italic', fontWeight: 300 }}>No surprises.</em>
             </h1>
             <p className="text-white/60 text-lg leading-relaxed">
-              One rate covers everything. No hourly billing, no add-on fees, no contracts.
-              Priced on the size of your business — not transaction counts that punish a busy month.
+              One rate covers your monthly books. No hourly billing, no contracts, no invoice
+              you didn&apos;t see coming. Priced on the size of your business — and if you want
+              more detail than the basics, it&apos;s an add-on with a number on it.
             </p>
           </div>
 
@@ -141,6 +170,76 @@ export default function PricingPage() {
                 </Link>
               </div>
             ))}
+          </div>
+
+          {/* Add-ons */}
+          <div className="mb-14">
+            <div className="mb-8 max-w-2xl">
+              <p className="text-teal-400 text-xs font-medium tracking-[0.22em] uppercase mb-4">
+                Add-ons
+              </p>
+              <h2
+                className="text-white leading-tight mb-4"
+                style={{ fontFamily: 'var(--font-cormorant)', fontSize: 'clamp(1.9rem, 3.5vw, 2.6rem)', fontWeight: 400 }}
+              >
+                Only pay for the detail you actually want.
+              </h2>
+              <p className="text-white/55 text-base leading-relaxed">
+                Most trade businesses need their books clean and organized — nothing more. If you want
+                extra detail in there, it costs extra, and you&apos;ll know the number before any work
+                starts. Skip all of it and your plan price is your plan price.
+              </p>
+            </div>
+
+            <div className="grid sm:grid-cols-2 gap-4">
+              {ADD_ONS.map((addon) => (
+                <div
+                  key={addon.name}
+                  className="rounded-xl border border-white/8 p-6 flex flex-col"
+                  style={{ backgroundColor: 'rgba(255,255,255,0.02)' }}
+                >
+                  <div className="flex items-baseline justify-between gap-4 mb-2">
+                    <h3 className="text-white text-sm font-medium">{addon.name}</h3>
+                    <span className="text-teal-400 text-sm font-medium whitespace-nowrap">
+                      {addon.price}<span className="text-white/30 text-xs">/mo</span>
+                    </span>
+                  </div>
+                  <p className="text-white/50 text-sm leading-relaxed">{addon.detail}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* What we don't do */}
+          <div
+            className="rounded-2xl border border-white/8 p-8 md:p-10 mb-14"
+            style={{ backgroundColor: 'rgba(255,255,255,0.02)' }}
+          >
+            <h3
+              className="text-white mb-4"
+              style={{ fontFamily: 'var(--font-cormorant)', fontSize: '1.6rem', fontWeight: 500 }}
+            >
+              What we don&apos;t do
+            </h3>
+            <p className="text-white/55 text-sm leading-relaxed mb-5 max-w-2xl">
+              We&apos;re bookkeepers, not accountants, and we&apos;re not trying to be. We don&apos;t
+              file your tax return, we don&apos;t give tax advice, and we don&apos;t replace your CPA.
+              What we do is hand your accountant books that are already clean, so they spend their time
+              on your taxes instead of billing you to fix a year of transactions.
+            </p>
+            <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-2">
+              {[
+                'No tax returns filed',
+                'No tax, legal, or investment advice',
+                'No payroll processing (we reconcile it)',
+                'Already have a CPA? Good — keep them.',
+              ].map((item) => (
+                <li key={item} className="flex items-start gap-3">
+                  <span className="text-white/25 mt-1.5 text-xs">—</span>
+                  <span className="text-white/45 text-sm leading-relaxed">{item}</span>
+                </li>
+              ))}
+            </ul>
           </div>
 
           {/* Not sure callout */}

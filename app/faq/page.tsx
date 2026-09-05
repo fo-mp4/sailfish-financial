@@ -21,6 +21,10 @@ const FAQS = [
         q: 'Do I need to do anything each month?',
         a: "Very little. Occasionally we may ask a quick question about an unusual transaction. Beyond that, your job is to run your business — we handle the books.",
       },
+      {
+        q: 'Do you integrate with Jobber, ServiceTitan, or my POS?',
+        a: "We can, but we usually don't need to — and that's on purpose. If you're already managing jobs, customers, and invoices in that software, duplicating all of it inside QuickBooks doesn't tell you anything new. You run your software, we run your books, and the totals tie out. If you do want a true sync, it's a $150/mo add-on and we'll set it up properly.",
+      },
     ],
   },
   {
@@ -28,7 +32,7 @@ const FAQS = [
     items: [
       {
         q: 'Are there any hidden fees?',
-        a: "No. Your monthly rate is your monthly rate. There's no extra charge for rush reports, email questions, or a busy month. Pricing only changes if you add entities beyond your plan tier — and you'd hear that from me in advance, never on an invoice.",
+        a: "No. Your monthly rate is your monthly rate. There's no extra charge for rush reports, email questions, or a busy month. Add-ons are the only thing that changes your price — and those are chosen by you, quoted up front, and never applied without your say-so. You'd hear about it in advance, never on an invoice.",
       },
       {
         q: 'What if I have months of catch-up work?',
@@ -49,7 +53,19 @@ const FAQS = [
       },
       {
         q: 'Do you handle payroll?',
-        a: "We don't process payroll directly, but we coordinate with your payroll provider and make sure payroll entries are recorded correctly in your books. If you need a payroll recommendation, we're happy to point you in the right direction.",
+        a: "We don't process payroll directly, but we coordinate with your payroll provider and make sure payroll entries are recorded correctly in your books — including splitting owner pay from employee pay and breaking out payroll taxes. If you need a payroll recommendation, we're happy to point you in the right direction.",
+      },
+      {
+        q: 'How much detail actually goes into my books?',
+        a: "As much as you need and not a bit more. The first question we ask is what you're using the books for. If it's to stay organized and hand your CPA something clean at year-end, the bank and card detail is enough — and that's most trade businesses. If you need job-level costs, class tracking, or reporting a lender or partner will read, tell us up front — that's real extra work and we'd scope and quote it separately rather than quietly absorb it. We'd rather charge you honestly for detail you asked for than pad your bill with detail you'll never look at.",
+      },
+      {
+        q: 'Do I need to send you receipts?',
+        a: "For everyday spending, no. The bank and card detail already tells us what was bought and from whom, so making you photograph every gas station receipt is busywork. Purchases over $2,500 are the exception — equipment, vehicles, property, anything with a purchase agreement or settlement statement — and we'll ask for those documents and attach them. If you want us managing receipts on an ongoing basis, that's a $75/mo add-on.",
+      },
+      {
+        q: 'Do you file my taxes?',
+        a: "No. We're bookkeepers, not a CPA firm — we don't file returns and we don't give tax advice. What we do is make sure your CPA gets books that are already clean and reconciled, so their time goes to your return instead of fixing a year of transactions. If you don't have a CPA yet, we can point you toward one. If you already have one you like, keep them — we work alongside accountants, not instead of them.",
       },
       {
         q: 'Will my books be ready for tax season?',

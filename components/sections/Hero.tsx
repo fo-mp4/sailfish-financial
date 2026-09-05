@@ -64,7 +64,7 @@ export default function Hero() {
                 transition-opacity duration-700 ${loaded ? 'opacity-100' : 'opacity-0'}`}
               style={{ transitionDelay: '100ms' }}
             >
-              Georgia &amp; Florida · Small Business Bookkeeping
+              Georgia &amp; Florida · Bookkeeping for the Trades
             </p>
 
             <h1
@@ -90,9 +90,9 @@ export default function Hero() {
                 transition-all duration-700 ${loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-5'}`}
               style={{ fontSize: '1.05rem', transitionDelay: '300ms', textShadow: '0 1px 16px rgba(7,24,48,0.9)' }}
             >
-              Flat-rate monthly bookkeeping for small businesses. Every account
-              categorized and reconciled, closed by the 5th — so you always know
-              exactly where your business stands.
+              Flat-rate monthly bookkeeping for contractors, plumbers, electricians,
+              landscapers, and the trades. Every account reconciled and closed by the
+              5th — so you can stop doing books at 11pm and get back on the job.
             </p>
 
             <div

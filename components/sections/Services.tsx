@@ -6,20 +6,9 @@ const services = [
           d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
       </svg>
     ),
-    title: 'Monthly Bookkeeping',
+    title: 'Every Account Connected',
     description:
-      'Every transaction categorized and reconciled — bank accounts, credit cards, all of it. Done before the 5th so you always know where you stand.',
-  },
-  {
-    icon: (
-      <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5}
-          d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
-      </svg>
-    ),
-    title: 'Monthly Reports & P&L',
-    description:
-      "A clean profit & loss, cash position, and month-over-month trends delivered every month — so you can see what's actually working instead of guessing from your bank balance.",
+      'Checking, savings, every credit card, that line of credit you forgot about — all pulled in through the bank feed. Nothing hand-typed, nothing missed.',
   },
   {
     icon: (
@@ -28,9 +17,20 @@ const services = [
           d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
       </svg>
     ),
-    title: 'Invoicing & Accounts Receivable',
+    title: 'Reconciled to the Statement',
     description:
-      'Invoices sent on your behalf, every open balance tracked, and overdue accounts followed up on — so you get paid without chasing anyone yourself.',
+      "Every bank and credit card account tied to its statement each month. Loans, notes, and cards on the balance sheet tie to something real — not a number somebody guessed at.",
+  },
+  {
+    icon: (
+      <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5}
+          d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+      </svg>
+    ),
+    title: 'Monthly Financial Statements',
+    description:
+      'A clean P&L, balance sheet, and cash position in your inbox after every close — so you can see what the month actually did instead of reading your bank balance and hoping.',
   },
   {
     icon: (
@@ -39,9 +39,20 @@ const services = [
           d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
       </svg>
     ),
-    title: 'Receipt & Expense Tracking',
+    title: '1099s & Vendor Tracking',
     description:
-      "Forward a receipt and it gets read, matched to the transaction, and filed against your books. No shoebox, no spreadsheet, nothing to reconstruct in April.",
+      "Every subcontractor payment tagged to a vendor all year long, so January is a report you pull — not three weeks of digging through bank history trying to remember who got paid what.",
+  },
+  {
+    icon: (
+      <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5}
+          d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+      </svg>
+    ),
+    title: 'Payroll & Fees Tied Out',
+    description:
+      'Payroll reconciled to your provider with owner pay split from employee pay, and card processing fees pulled out of your lump deposits so your real revenue is the number on the page.',
   },
   {
     icon: (
@@ -52,18 +63,7 @@ const services = [
     ),
     title: 'QuickBooks Setup & Cleanup',
     description:
-      'A chart of accounts built around how your business actually makes money — not a generic template. Starting fresh or untangling months of messy data, done right the first time.',
-  },
-  {
-    icon: (
-      <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5}
-          d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
-      </svg>
-    ),
-    title: 'Tax Estimates & Year-End Prep',
-    description:
-      "Quarterly estimates so April is never a surprise, and a clean, organized file for your CPA at year-end. Books structured for your entity from day one — LLC, partnership, or S-corp.",
+      "A chart of accounts built around how a trade business actually makes money — not a generic template. Starting fresh or untangling months you fell behind on, done right the first time.",
   },
 ]
 
@@ -77,14 +77,15 @@ export default function Services() {
       <div className="max-w-6xl mx-auto px-6 relative">
 
         <div className="mb-16 max-w-2xl">
-          <p className="text-teal-400 text-xs font-medium tracking-[0.2em] uppercase mb-4">What&apos;s included</p>
+          <p className="text-teal-400 text-xs font-medium tracking-[0.2em] uppercase mb-4">In every plan</p>
           <h2 className="font-serif text-white text-4xl md:text-5xl leading-tight mb-5" style={{ fontWeight: 400 }}>
             Everything you need.<br />
             <em style={{ color: '#14A8C8', fontStyle: 'italic', fontWeight: 300 }}>Nothing you don&apos;t.</em>
           </h2>
           <p className="text-white/65 text-lg leading-relaxed">
-            One flat monthly rate covers all of this. No hourly billing, no add-on fees, no surprises.
-            Just clean books and clear numbers — delivered on time, every month.
+            One flat monthly rate covers all of this, at every plan level. No hourly billing, no
+            surprise invoices. If you need more detail than this in your books, it&apos;s an add-on
+            with a price on it — quoted before any work starts, never billed after the fact.
           </p>
         </div>
 

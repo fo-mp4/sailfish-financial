@@ -32,7 +32,7 @@ export default function CTABand() {
         {/* TODO: when a Calendly/Cal.com account exists, replace the mailto above
             with a "Book a free 20-minute books review" link — a booked call
             converts far better than an email. */}
-        <p className="mt-8 text-silver/30 text-xs">Serving small businesses across Georgia and Florida</p>
+        <p className="mt-8 text-silver/30 text-xs">Serving contractors, trades &amp; service businesses across Georgia and Florida</p>
       </div>
     </section>
   )

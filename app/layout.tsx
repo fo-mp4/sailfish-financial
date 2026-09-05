@@ -24,10 +24,10 @@ const cinzel = Cinzel({
 })
 
 export const metadata: Metadata = {
-  title: 'Sailfish Financial — Monthly Bookkeeping for Small Businesses',
+  title: 'Sailfish Financial — Monthly Bookkeeping for the Trades',
   description:
-    'Flat-rate monthly bookkeeping for small businesses in Georgia and Florida. Every account categorized and reconciled, P&L and cash flow reports, invoicing and AR — books closed by the 5th.',
-  keywords: ['bookkeeping', 'small business bookkeeping', 'monthly bookkeeping', 'reconciliation', 'QuickBooks', 'catch-up bookkeeping', 'accounts receivable', 'Georgia', 'Florida'],
+    'Flat-rate monthly bookkeeping for contractors, plumbers, electricians, landscapers, and service businesses in Georgia and Florida. Every account reconciled, 1099s tracked, statements by the 5th.',
+  keywords: ['bookkeeping', 'contractor bookkeeping', 'trades bookkeeping', 'plumber bookkeeping', 'electrician bookkeeping', 'landscaper bookkeeping', 'monthly bookkeeping', 'reconciliation', 'QuickBooks', 'catch-up bookkeeping', '1099', 'Georgia', 'Florida'],
   openGraph: {
     title: 'Sailfish Financial',
     description: 'Your books, handled.',
